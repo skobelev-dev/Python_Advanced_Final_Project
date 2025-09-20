@@ -5,7 +5,7 @@ from sqlalchemy import String, create_engine, ForeignKey, text
 from sqlalchemy.orm import DeclarativeBase, sessionmaker, query, Mapped, mapped_column, relationship
 from sqlalchemy.sql.annotation import Annotated
 from sqlalchemy_utils import create_database, database_exists
-from config import settings
+from src.config import settings
 
 class Base(DeclarativeBase):
     pass
@@ -88,9 +88,6 @@ class Tweet(Base):
         secondary="pictures_in_tweets",
     )
 
-    def to_dict(self):
-        return {"id": self.id, "text": self.tweet_data}
-
 
 
 
@@ -119,7 +116,7 @@ def init_users():
     api_keys = ("0c77a99586291d71d025b6bdcee9158a", "e418487529b2c07a1e67bf93af01b08d",
                 "e12508243b7392b423c4c6f4cd3baecc", "c25b724ebe8d1ad71c2bd553d31a5760",
                 "2d2bd7a434ababe9bd12bc0b145dbbba")
-    users = map(lambda u_name, s_name, key: User(apy_key=key, usernames=u_name, shortname=s_name),
+    map(lambda u_name, s_name, key: User(apy_key=key, usernames=u_name, shortname=s_name),
                 usernames, shortnames, api_keys)
 
 def create_tweet(api_key: str, tweet_data: str, tweet_media_ids: List[int] = None):
