@@ -1,4 +1,4 @@
-from fastapi import APIRouter, HTTPException, Header
+from fastapi import APIRouter, HTTPException
 
 from starlette import status
 
@@ -11,11 +11,13 @@ user_router = APIRouter()
 
 @user_router.get("/api/users/me", tags=["Пользователи 🙆‍♂️"], summary="Информация о себе")
 async def read_user_me(api_key: str = DEP) -> MeSchema:
-    return MeSchema(**services.UserService.me(api_key))
+    res = await services.UserService.me(api_key)
+    return MeSchema(**res)
 
 @user_router.get("/api/users/{id}", tags=["Пользователи 🙆‍♂️"], summary="Информация о другом пользователе")
 async def read_user_other(id: int) -> MeSchema:
-    return MeSchema(**services.UserService.other(id))
+    res = await services.UserService.other(id)
+    return MeSchema(**res)
 
 
 @user_router.delete("/api/users/{id}/follow" ,
@@ -23,7 +25,7 @@ async def read_user_other(id: int) -> MeSchema:
           tags=["Пользователи 🙆‍♂️"],
           status_code=200)
 async def unfollow_on_user(id: int, api_key: str = DEP) -> ResponseSchema:
-    result = services.UserService.unfollow(id, api_key)
+    result = await services.UserService.unfollow(id, api_key)
     if result:
         return ResponseSchema(result=result)
     data = ResponseSchema(result=result).model_dump()
@@ -36,7 +38,7 @@ async def unfollow_on_user(id: int, api_key: str = DEP) -> ResponseSchema:
           tags=["Пользователи 🙆‍♂️"],
           status_code=201)
 async def follow_on_user(id: int, api_key: str = DEP) -> ResponseSchema:
-    result = services.UserService.follow(id, api_key)
+    result = await services.UserService.follow_on(id, api_key)
     if result:
         return ResponseSchema(result=result)
     data = ResponseSchema(result=result).model_dump()

@@ -14,7 +14,8 @@ class User(Base):
 
     tweets_liked: Mapped[list["Tweet"]] = relationship(
         back_populates="users_liked",
-        secondary="likes_on_tweets"
+        secondary="likes_on_tweets",
+        lazy="selectin"
     )
 
     followers: Mapped[set["User"]] = relationship(
@@ -22,12 +23,14 @@ class User(Base):
         secondary="followers_table",
         primaryjoin="User.api_key == Followers.following_api_key",
         secondaryjoin="User.api_key == Followers.follower_api_key",
-        collection_class=set
+        collection_class=set,
+        lazy="selectin"
     )
     follow: Mapped[set["User"]] = relationship(
         back_populates="followers",
         secondary="followers_table",
         primaryjoin="User.api_key == Followers.follower_api_key",
         secondaryjoin="User.api_key == Followers.following_api_key",
-        collection_class=set
+        collection_class=set,
+        lazy="selectin"
     )

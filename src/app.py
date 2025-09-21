@@ -1,11 +1,19 @@
+from contextlib import asynccontextmanager
+
 from fastapi.encoders import jsonable_encoder
 from starlette.responses import JSONResponse, FileResponse
 from src.api.config import templates, common_query_param
 from fastapi import FastAPI, Request, Depends
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
-
+from src.models.engine import check_db
 from src.api import main_router
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    check_db()
+    yield
+
 
 app = FastAPI(dependencies=[Depends(common_query_param)])
 

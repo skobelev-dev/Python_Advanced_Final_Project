@@ -27,6 +27,7 @@ target_metadata = Base.metadata
 # other values from the config, defined by the needs of env.py,
 # can be acquired:
 config.set_main_option("sqlalchemy.url", settings.database_url_psycopg)
+# config.set_main_option("sqlalchemy.url", settings.database_url_asyncpg + "?async_callback=True")
 # ... etc.
 
 
@@ -69,7 +70,7 @@ def run_migrations_online() -> None:
 
     with connectable.connect() as connection:
         context.configure(
-            connection=connection, target_metadata=target_metadata
+            connection=connection, target_metadata=target_metadata, compare_server_default=True
         )
 
         with context.begin_transaction():

@@ -11,4 +11,5 @@ class Picture(Base):
     tweets: Mapped[list["Tweet"]] = relationship(
         back_populates="pictures",
         secondary="pictures_in_tweets",
+        lazy="selectin"
     )

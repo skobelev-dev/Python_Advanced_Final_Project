@@ -20,11 +20,7 @@ class Settings(BaseSettings):
     def get_path():
         path = str(os.path.abspath(__file__))
         src_path = os.path.join("src", "config.py")
-        # print(path)
-        # print(src_path)
-        # print("вот", path[:-len(str(src_path))] + ".env")
         path = path[:-len(str(src_path))] + ".env" if path.endswith(src_path) else path
-        print(path)
         return path
 
     model_config = SettingsConfigDict(env_file=get_path())

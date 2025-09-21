@@ -20,7 +20,7 @@ async def add_media(file: Annotated[UploadFile, File(description="only jpg allow
         )
     try:
         path = f"static/pictures/{file.filename}"
-        img_id = services.PictureService.create_picture(path)
+        img_id = await services.PictureService.create_picture(path)
         async with aiofiles.open(path, 'wb') as new_file:
             data = await file.read()
             await new_file.write(data)

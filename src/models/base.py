@@ -2,10 +2,12 @@ from typing import Annotated
 
 from sqlalchemy.orm import DeclarativeBase, mapped_column
 
+from sqlalchemy.ext.asyncio import AsyncAttrs
+
 
 int_pk = Annotated[int, mapped_column(primary_key=True)]
 
-class Base(DeclarativeBase):
+class Base(AsyncAttrs, DeclarativeBase):
 
     repr_cols_num = 3
     repr_cols_tuple = ()

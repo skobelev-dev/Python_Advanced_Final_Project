@@ -1,6 +1,6 @@
-from fastapi import Header, Depends
+from fastapi import Header, Depends, APIRouter
 
-
+router = APIRouter()
 
 from starlette.templating import Jinja2Templates
 
@@ -15,3 +15,4 @@ DEP = Depends(common_query_param)
 templates = Jinja2Templates(directory='templates')
 
 allowed_content_types = {"image/jpeg"}
+
