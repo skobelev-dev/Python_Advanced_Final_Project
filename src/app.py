@@ -8,20 +8,31 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from src.models.engine import check_db
 from src.api import main_router
+from fastapi.middleware.cors import CORSMiddleware
+
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     check_db()
+    print("done")
     yield
 
 
-app = FastAPI(dependencies=[Depends(common_query_param)])
+app = FastAPI(dependencies=[Depends(common_query_param)], lifespan=lifespan)
 
 app.include_router(main_router)
 
 app.mount("/css", StaticFiles(directory="static/css"), name="css")
 app.mount("/js", StaticFiles(directory="static/js"), name="js")
 app.mount("/static", StaticFiles(directory="static"), name="static")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[],
+    # allow_methods=["GET", "POST", "PUT", "DELETE"],
+    # allow_headers=["*"],
+)
 
 @app.get("/favicon.ico", include_in_schema=False)
 async def favicon():

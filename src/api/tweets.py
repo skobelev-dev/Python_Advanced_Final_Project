@@ -18,6 +18,15 @@ async def add_tweet(tweet: TweetAddSchema, api_key: str = DEP) -> TweetSchema:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=str(e))
     return TweetSchema(tweet_id=num, result=True)
 
+@tweet_router.delete("/api/tweets/{id}" ,summary="Удалить твит",  tags=["Твиты 📄"], status_code=200)
+async def add_tweet(id: int, api_key: str = DEP) -> ResponseSchema:
+
+    try:
+        res = await services.TweetService.del_tweet(api_key, id)
+    except ValueError as e:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=str(e))
+    return ResponseSchema(result=res)
+
 
 @tweet_router.post("/api/tweets/{id}/likes" ,summary="Поставить лайк на твит",  tags=["Твиты 📄"], status_code=201)
 async def add_like_on_tweet(id: int, api_key: str = DEP) -> ResponseSchema:

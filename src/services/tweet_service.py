@@ -27,6 +27,18 @@ class TweetService:
             return tweet.id
 
     @staticmethod
+    async def del_tweet(api_key: str, tweet_id: int) -> bool:
+        """Создание нового твита"""
+        async with session() as s:
+            res = await s.execute(select(Tweet).filter_by(api_key=api_key, id=tweet_id))
+            tweet = res.scalar_one_or_none()
+            if tweet is None:
+                raise ValueError(f'tweet with id {id=} not found')
+            await s.delete(tweet)
+            await s.commit()
+            return True
+
+    @staticmethod
     async def add_like(id:int, api_key: str) -> bool:
         """Создание лайка на твит"""
         async with session() as s:
