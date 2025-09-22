@@ -1,31 +1,27 @@
+import os.path
 from contextlib import asynccontextmanager
-
+import pathlib
 from fastapi.encoders import jsonable_encoder
 from starlette.responses import JSONResponse, FileResponse
-from src.api.config import templates, common_query_param
+from src.api.config import templates, common_query_param, get_session, get_session_for_testing
 from fastapi import FastAPI, Request, Depends
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
-from src.models.engine import check_db
 from src.api import main_router
 from fastapi.middleware.cors import CORSMiddleware
 
 
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    check_db()
-    print("done")
-    yield
+s_dept = get_session_for_testing
+app = FastAPI(dependencies=[Depends(common_query_param), Depends(get_session)])
 
 
-app = FastAPI(dependencies=[Depends(common_query_param)], lifespan=lifespan)
 
 app.include_router(main_router)
-
-app.mount("/css", StaticFiles(directory="static/css"), name="css")
-app.mount("/js", StaticFiles(directory="static/js"), name="js")
-app.mount("/static", StaticFiles(directory="static"), name="static")
+path = pathlib.Path(__file__).parent
+app.mount("/css", StaticFiles(directory=os.path.join(path, "static", "css")), name="css")
+app.mount("/js", StaticFiles(directory=os.path.join(path, "static", "js")), name="js")
+app.mount("/static", StaticFiles(directory=os.path.join(path, "static")), name="static")
 
 app.add_middleware(
     CORSMiddleware,

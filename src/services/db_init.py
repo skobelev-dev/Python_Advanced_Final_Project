@@ -1,12 +1,15 @@
-from src.models import session, engine
-from sqlalchemy_utils import create_database, database_exists
-from src.config import settings
-from src.models.base import Base
-from src.models.user import User
+import os.path
+
+from sqlalchemy import select
+
+from src.models import * # noqa
+
 import asyncio
 
 
-async def init_users():
+
+async def init_users(test_db: bool = False):
+    session, engine = get_session(test_db)
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.drop_all)
         await conn.run_sync(Base.metadata.create_all)
@@ -21,5 +24,17 @@ async def init_users():
         s.add_all(map(lambda u_name, s_name, key: User(api_key=key, username=u_name, shortname=s_name),
                     usernames, shortnames, api_keys))
         await s.commit()
+
+    async with session() as s:
+        for name in ('4f071486a3ec42b1c791e2e05150794b.jpeg', 'jax.jpg'):
+            path = os.path.join('static', 'pictures', name)
+            res = await s.execute(select(Picture.id).filter(Picture.path == path))
+
+            exist = res.scalar_one_or_none()
+            if not exist:
+
+                picture = Picture(path=path)
+                s.add(picture)
+                await s.commit()
 if __name__ == '__main__':
     asyncio.run(init_users())

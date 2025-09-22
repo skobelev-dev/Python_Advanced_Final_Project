@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field, field_validator, ValidationError, FilePath
+from pydantic import BaseModel, Field, field_validator, ValidationError, FilePath, ConfigDict
 from typing import List, Annotated
 import random
 
@@ -13,6 +13,8 @@ my_id = Annotated[int, Field(
 
 class ResponseSchema(BaseModel):
     result: bool
+
+    model_config = ConfigDict(extra='forbid')
 
 class TweetAddSchema(BaseModel):
     tweet_data: str = Field(max_length=300)

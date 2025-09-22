@@ -1,6 +1,5 @@
 from sqlalchemy.orm import mapped_column, Mapped, relationship
-from sqlalchemy import String, ForeignKey, text, select, func
-from sqlalchemy.ext.hybrid import hybrid_property
+from sqlalchemy import String, ForeignKey, text
 from src.models.base import Base, int_pk
 from src import models
 import datetime

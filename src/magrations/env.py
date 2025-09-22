@@ -5,7 +5,7 @@ from sqlalchemy import pool
 
 print(os.path.abspath(''))
 
-from src.models import *
+from src.models import * # noqa
 from src.config import settings
 from alembic import context
 
