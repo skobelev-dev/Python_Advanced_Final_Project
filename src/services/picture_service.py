@@ -12,5 +12,5 @@ class PictureService:
         picture = Picture(path=path)
         s.add(picture)
         await s.commit()
-        await s.refresh(picture.id)
+        await s.refresh(picture)
         return picture.id

@@ -1,10 +1,10 @@
 from fastapi import APIRouter, HTTPException
 from starlette import status
-
+from pydantic import ValidationError
 from src import services
 from src.api.config import DEP, SDEP
 
-from src.schemas import TweetAddSchema, TweetSchema, ResponseSchema, TweetsSchema
+from src.schemas import TweetAddSchema, TweetSchema, ResponseSchema, TweetsSchema, TweetsSchemaPathEdition
 
 tweet_router = APIRouter()
 
@@ -63,5 +63,7 @@ async def get_tweets(api_key: str = DEP, s = SDEP) -> TweetsSchema:
     if res is False:
         data = ResponseSchema(result=res).model_dump()
         data["msg"] = 'No such user or tweet in db'
-        raise data
-    return TweetsSchema(**res)
+        return data
+
+    response = TweetsSchema(**res)
+    return response

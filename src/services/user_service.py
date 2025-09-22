@@ -84,7 +84,8 @@ class UserService:
 
         res = await s.execute(select(User).filter_by(api_key=api_key))
         me = res.scalar_one_or_none()
-
+        if me is None:
+            raise ValueError(f'no such {api_key=} in db')
         data = {
             "result": True,
             "user": {

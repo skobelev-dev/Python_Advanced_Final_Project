@@ -1,4 +1,5 @@
 import os.path
+import pathlib
 
 from sqlalchemy import select
 
@@ -6,6 +7,7 @@ from src.models import * # noqa
 
 import asyncio
 
+from src.services.tweet_service import TweetService
 
 
 async def init_users(test_db: bool = False):
@@ -27,7 +29,8 @@ async def init_users(test_db: bool = False):
 
     async with session() as s:
         for name in ('4f071486a3ec42b1c791e2e05150794b.jpeg', 'jax.jpg'):
-            path = os.path.join('static', 'pictures', name)
+            prefix = pathlib.Path(__file__).parent.parent
+            path = os.path.join(prefix, 'static', 'pictures', name)
             res = await s.execute(select(Picture.id).filter(Picture.path == path))
 
             exist = res.scalar_one_or_none()
@@ -36,5 +39,6 @@ async def init_users(test_db: bool = False):
                 picture = Picture(path=path)
                 s.add(picture)
                 await s.commit()
+        await TweetService.create_tweet(tweet_data="Тестовый твит", api_key="e418487529b2c07a1e67bf93af01b08d", tweet_media_ids=[1, 2], s=s )
 if __name__ == '__main__':
     asyncio.run(init_users())

@@ -1,4 +1,5 @@
-from pydantic import BaseModel, Field, field_validator, ValidationError, FilePath, ConfigDict
+from pydantic import BaseModel, Field, field_validator, ValidationError, ConfigDict, FilePath
+from pathlib import Path
 from typing import List, Annotated
 import random
 
@@ -50,6 +51,12 @@ class TweetMiddlewareSchema(BaseModel):
     attachments: List[FilePath]
     author: Author
     likes: list[UserWhoLikedTweet]
+
+class TweetMiddlewareSchemaPathEdition(TweetMiddlewareSchema):
+    attachments: List[Path]
+
+class TweetsSchemaPathEdition(ResponseSchema):
+    tweets: list[TweetMiddlewareSchemaPathEdition]
 
 class TweetsSchema(ResponseSchema):
     tweets: list[TweetMiddlewareSchema]

@@ -28,9 +28,10 @@ async def ac():
     app.dependency_overrides[get_session] = s_dept
 
 
-    async with AsyncClient(transport=ASGITransport(app=app),
+    async with AsyncClient(transport=ASGITransport(app=app, raise_app_exceptions=False),
                            base_url="http://127.0.0.1/api",
-                           headers={"Api-key": "test"}) as async_client:
+                           headers={"Api-key": "test"},
+                           ) as async_client:
 
         yield async_client
 
@@ -53,5 +54,9 @@ async def gnt():
 @pytest.fixture
 async def gnf():
     _ = await gn('followers_table')
-    time.sleep(10)
+    yield _
+
+@pytest.fixture
+async def gnl():
+    _ = await gn('likes_on_tweets')
     yield _

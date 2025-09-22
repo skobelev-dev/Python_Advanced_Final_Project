@@ -1,6 +1,6 @@
 import os.path
 from typing import Annotated
-
+import pathlib
 import aiofiles
 from fastapi import HTTPException, UploadFile, File, APIRouter, Header
 from starlette import status
@@ -20,7 +20,8 @@ async def add_media(file: Annotated[UploadFile, File(description="only jpg allow
             detail=f"Allowed content types: {allowed_content_types}"
         )
     try:
-        path = os.path.join('static', 'pictures', file.filename)
+        prefix = pathlib.Path(__file__).parent.parent
+        path = os.path.join(prefix, 'static', 'pictures', file.filename)
         img_id = await services.PictureService.create_picture(path, s = s)
         async with aiofiles.open(path, 'wb') as new_file:
             data = await file.read()
