@@ -1,6 +1,7 @@
 from src.models import Picture
 from sqlalchemy import select
 
+
 class PictureService:
     @staticmethod
     async def create_picture(path: str, s) -> int:

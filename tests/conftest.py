@@ -20,18 +20,20 @@ async def reset_and_seed_db():
 
     yield
 
+
 @pytest.fixture
 async def ac():
     from httpx import AsyncClient
     from httpx import ASGITransport
     from src.app import app, s_dept, get_session
+
     app.dependency_overrides[get_session] = s_dept
 
-
-    async with AsyncClient(transport=ASGITransport(app=app, raise_app_exceptions=False),
-                           base_url="http://127.0.0.1/api",
-                           headers={"Api-key": "test"},
-                           ) as async_client:
+    async with AsyncClient(
+        transport=ASGITransport(app=app, raise_app_exceptions=False),
+        base_url="http://127.0.0.1/api",
+        headers={"Api-key": "test"},
+    ) as async_client:
 
         yield async_client
 
@@ -39,24 +41,27 @@ async def ac():
 async def gn(table_name: str):
     async def wrapper():
         async with engine.connect() as c:
-            res = await c.execute(text(f'select count(*) from {table_name}'))
+            res = await c.execute(text(f"select count(*) from {table_name}"))
             num = res.scalar()
 
             return num
+
     return wrapper
 
 
 @pytest.fixture
 async def gnt():
-    _ = await gn('tweets')
+    _ = await gn("tweets")
     yield _
+
 
 @pytest.fixture
 async def gnf():
-    _ = await gn('followers_table')
+    _ = await gn("followers_table")
     yield _
+
 
 @pytest.fixture
 async def gnl():
-    _ = await gn('likes_on_tweets')
+    _ = await gn("likes_on_tweets")
     yield _

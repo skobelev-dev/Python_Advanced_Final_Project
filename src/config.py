@@ -1,6 +1,7 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
 import os
 
+
 class Settings(BaseSettings):
     DB_HOST: str
     DB_PORT: int
@@ -20,9 +21,10 @@ class Settings(BaseSettings):
     def get_path():
         path = str(os.path.abspath(__file__))
         src_path = os.path.join("src", "config.py")
-        path = path[:-len(str(src_path))] + ".env" if path.endswith(src_path) else path
+        path = path[: -len(str(src_path))] + ".env" if path.endswith(src_path) else path
         return path
 
     model_config = SettingsConfigDict(env_file=get_path())
+
 
 settings = Settings()

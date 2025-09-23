@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncAttrs
 
 int_pk = Annotated[int, mapped_column(primary_key=True)]
 
+
 class Base(AsyncAttrs, DeclarativeBase):
 
     repr_cols_num = 3

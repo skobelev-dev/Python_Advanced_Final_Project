@@ -6,7 +6,7 @@ authors = [
     {name = "dabil",email = "feofeonf@yandex.ru"}
 ]
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.13, <4.0"
 dependencies = [
     "fastapi (>=0.117.1,<0.118.0)",
     "uvicorn (>=0.36.0,<0.37.0)",
@@ -15,7 +15,8 @@ dependencies = [
     "aiofiles (>=24.1.0,<25.0.0)",
     "pathlib (>=1.0.1,<2.0.0)",
     "pydantic (>=2.11.9,<3.0.0)",
-    "asyncio (>=4.0.0,<5.0.0)"
+    "asyncio (>=4.0.0,<5.0.0)",
+    "loguru (>=0.7.3,<0.8.0)"
 ]
 
 [dependency-groups]
@@ -24,7 +25,8 @@ dev = [
     "httpx (>=0.28.1,<0.29.0)",
     "sqlalchemy (>=2.0.43,<3.0.0)",
     "pathlib (>=1.0.1,<2.0.0)",
-    "asyncio (>=4.0.0,<5.0.0)"
+    "asyncio (>=4.0.0,<5.0.0)",
+    "black (>=25.9.0,<26.0.0)"
 ]
 
 

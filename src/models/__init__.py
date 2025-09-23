@@ -14,5 +14,5 @@ __all__ = [
     "PicturesInTweets",
     "Followers",
     "LikeOnTweet",
-    "get_session"
+    "get_session",
 ]
