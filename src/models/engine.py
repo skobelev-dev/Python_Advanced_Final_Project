@@ -12,12 +12,15 @@ from src.config import settings
 
 
 def get_engine(for_testing=False):
+    exist = None
     if for_testing:
         ext = "_test"
     else:
         ext = ""
     if not database_exists(settings.database_url_psycopg + ext):
         create_database(settings.database_url_psycopg + ext)
+    else:
+        exist = True
 
     engine = create_async_engine(
         settings.database_url_asyncpg + ext,
@@ -26,10 +29,10 @@ def get_engine(for_testing=False):
         max_overflow=20,
         pool_timeout=30,
     )
-    return engine
+    return engine, exist
 
 
 def get_async_session(for_testing=False):
-    engine = get_engine(for_testing)
+    engine, exist = get_engine(for_testing)
     session = async_sessionmaker(engine, expire_on_commit=False, autoflush=False)
-    return session, engine
+    return session, (engine, exist)

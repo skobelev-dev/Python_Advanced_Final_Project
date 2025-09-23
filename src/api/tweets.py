@@ -8,7 +8,7 @@ from src.schemas import (
     ResponseSchema,
     TweetAddSchema,
     TweetSchema,
-    TweetsSchema,
+    TweetsSchemaPathEdition,
 )
 
 tweet_router = APIRouter()
@@ -98,7 +98,7 @@ async def delete_like_on_tweet(id: int, api_key: str = DEP, s=SDEP) -> ResponseS
     tags=["Твиты 📄"],
     status_code=200,
 )
-async def get_tweets(api_key: str = DEP, s=SDEP) -> TweetsSchema:
+async def get_tweets(api_key: str = DEP, s=SDEP) -> TweetsSchemaPathEdition:
     logger.info(f"Пользователь {api_key=} запрашивает твиты для своей ленты")
     res = await services.TweetService.show_tweets_for_user_sorted_by_likes(api_key, s=s)
     logger.debug(res)
@@ -108,5 +108,5 @@ async def get_tweets(api_key: str = DEP, s=SDEP) -> TweetsSchema:
         logger.exception(data)
         raise HTTPException(404, data)
 
-    response = TweetsSchema(**res)
+    response = TweetsSchemaPathEdition(**res)
     return response

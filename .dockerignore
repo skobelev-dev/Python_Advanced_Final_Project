@@ -1,0 +1,10 @@
+tests
+.coverage
+mypy.ini
+pytest.ini
+README.md
+.gitignore
+.env
+.idea
+.venv
+.env_pgpass

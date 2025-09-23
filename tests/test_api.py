@@ -4,7 +4,7 @@ import pathlib
 
 import pytest
 
-from src.schemas import ResponseSchema, TweetSchema, TweetsSchema
+from src.schemas import ResponseSchema, TweetSchema, TweetsSchemaPathEdition
 
 
 @pytest.mark.parametrize("img_ids", [[], [1], [1, 2]])
@@ -102,7 +102,7 @@ async def test_get_sorted_tweets(ac, gnt, gnl):
     rep1 = ResponseSchema(**rep1.json())
     assert rep1
     resp = await ac.get("/tweets")
-    data = TweetsSchema(**resp.json())
+    data = TweetsSchemaPathEdition(**resp.json())
     assert data
     for index, tweet in enumerate(data.tweets):
         if index == 0:

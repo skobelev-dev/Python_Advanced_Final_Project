@@ -1,5 +1,6 @@
 import os.path
 import pathlib
+from contextlib import asynccontextmanager
 
 from fastapi import Depends, FastAPI, Request, status
 from fastapi.encoders import jsonable_encoder
@@ -16,13 +17,25 @@ from src.api.config import (
     templates,
 )
 from src.logging_loguru import logger
+from src.services.db_init import init_users
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    logger.info("Приложение только что запустилось")
+    await init_users()
+    yield
+
 
 s_dept = get_session_for_testing
-app = FastAPI(dependencies=[Depends(common_query_param), Depends(get_session)])
+app = FastAPI(
+    dependencies=[Depends(common_query_param), Depends(get_session)], lifespan=lifespan
+)
 
 
 app.include_router(main_router)
 path = pathlib.Path(__file__).parent
+logger.info("Путь до статики")
 app.mount(
     "/css", StaticFiles(directory=os.path.join(path, "static", "css")), name="css"
 )

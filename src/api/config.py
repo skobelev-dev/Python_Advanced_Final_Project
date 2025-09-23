@@ -1,5 +1,6 @@
 from fastapi import Depends, Header
 from starlette.templating import Jinja2Templates
+from pathlib import Path
 
 from src.models.engine import get_async_session
 
@@ -31,6 +32,6 @@ DEP = Depends(common_query_param)
 SDEP = Depends(get_session)
 # S_DEPT = Depends(get_session_for_testing)
 
-templates = Jinja2Templates(directory="templates")
+templates = Jinja2Templates(directory=Path(__file__).parent.parent / "templates")
 
 allowed_content_types = {"image/jpeg"}

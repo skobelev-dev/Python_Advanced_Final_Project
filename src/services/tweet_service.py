@@ -1,4 +1,4 @@
-from typing import Dict, Any
+from typing import Any, Dict
 
 from sqlalchemy import and_, case, select, text
 from sqlalchemy.orm import joinedload, selectinload

@@ -2,14 +2,8 @@ import random
 from pathlib import Path
 from typing import Annotated, List
 
-from pydantic import (
-    BaseModel,
-    ConfigDict,
-    Field,
-    FilePath,
-    ValidationError,
-    field_validator,
-)
+from pydantic import (BaseModel, ConfigDict, Field, FilePath, ValidationError,
+                      field_validator)
 
 
 def get_random_id():

@@ -1,4 +1,5 @@
-from src.models.asstiotion_tables import Followers, LikeOnTweet, PicturesInTweets
+from src.models.asstiotion_tables import (Followers, LikeOnTweet,
+                                          PicturesInTweets)
 from src.models.base import Base, int_pk
 from src.models.engine import get_async_session
 from src.models.picture import Picture

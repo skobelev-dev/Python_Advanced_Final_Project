@@ -1,5 +1,4 @@
 import os.path
-import pathlib
 from typing import Annotated
 
 import aiofiles
@@ -28,9 +27,8 @@ async def add_media(
             detail=f"Allowed content types: {allowed_content_types}",
         )
     try:
-        prefix = pathlib.Path(__file__).parent.parent
         path = os.path.join(
-            prefix, "static", "pictures", file.filename if file.filename else " "
+            "static", "pictures", file.filename if file.filename else " "
         )
         img_id = await services.PictureService.create_picture(path, s=s)
         logger.debug(img_id)
