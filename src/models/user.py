@@ -2,6 +2,7 @@ from sqlalchemy import Sequence, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from src.models.base import Base
+from src import models
 
 
 class User(Base):
@@ -14,9 +15,11 @@ class User(Base):
     username: Mapped[str] = mapped_column(String(40), nullable=False)
     shortname: Mapped[str] = mapped_column(String(40), nullable=False, unique=True)
 
-    tweets: Mapped[list["Tweet"]] = relationship(back_populates="user", lazy="selectin")
+    tweets: Mapped[list["models.tweet.Tweet"]] = relationship(
+        back_populates="user", lazy="selectin"
+    )
 
-    tweets_liked: Mapped[list["Tweet"]] = relationship(
+    tweets_liked: Mapped[list["models.tweet.Tweet"]] = relationship(
         back_populates="users_liked", secondary="likes_on_tweets", lazy="selectin"
     )
 

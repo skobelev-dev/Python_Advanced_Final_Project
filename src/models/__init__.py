@@ -1,6 +1,6 @@
 from src.models.asstiotion_tables import Followers, LikeOnTweet, PicturesInTweets
 from src.models.base import Base, int_pk
-from src.models.engine import get_session
+from src.models.engine import get_async_session
 from src.models.picture import Picture
 from src.models.tweet import Tweet
 from src.models.user import User
@@ -14,5 +14,5 @@ __all__ = [
     "PicturesInTweets",
     "Followers",
     "LikeOnTweet",
-    "get_session",
+    "get_async_session",
 ]

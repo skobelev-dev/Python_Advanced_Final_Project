@@ -1,10 +1,10 @@
 from fastapi import Depends, Header
 from starlette.templating import Jinja2Templates
 
-from src.models.engine import get_session
+from src.models.engine import get_async_session
 
-async_session, *_ = get_session()
-async_session_for_testing, *_ = get_session(for_testing=True)
+async_session, *_ = get_async_session()
+async_session_for_testing, *_ = get_async_session(for_testing=True)
 
 DEFAULT_API_KEY = "test"
 

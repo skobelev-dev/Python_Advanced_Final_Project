@@ -114,7 +114,7 @@ async def test_get_sorted_tweets(ac, gnt, gnl):
 
 
 @pytest.mark.asyncio
-async def test_exception(ac):
+async def test_to_rise_exception(ac):
     response1 = await ac.get("/exc_test")
     assert response1.status_code == 500
     print(response1.json())

@@ -28,7 +28,9 @@ async def read_user_other(id: int, s=SDEP) -> MeSchema:
     logger.info(f"Пользователь попадает на страничку к пользователю {id=}")
     res = await services.UserService.other(id, s=s)
     logger.debug(res)
-    return MeSchema(**res)
+    if res:
+        return MeSchema(**res)
+    raise HTTPException(404, f"{res=}")
 
 
 @user_router.delete(

@@ -106,7 +106,7 @@ async def get_tweets(api_key: str = DEP, s=SDEP) -> TweetsSchema:
         data = ResponseSchema(result=res).model_dump()
         data["msg"] = "No such user or tweet in db"
         logger.exception(data)
-        return data
+        raise HTTPException(404, data)
 
     response = TweetsSchema(**res)
     return response

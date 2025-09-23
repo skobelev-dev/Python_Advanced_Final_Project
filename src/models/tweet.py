@@ -19,9 +19,9 @@ class Tweet(Base):
         server_default=text("TIMEZONE('utc', now())")
     )
 
-    user: Mapped["User"] = relationship(back_populates="tweets")
+    user: Mapped["models.user.User"] = relationship(back_populates="tweets")
 
-    users_liked: Mapped[set["User"]] = relationship(
+    users_liked: Mapped[set["models.user.User"]] = relationship(
         back_populates="tweets_liked",
         secondary="likes_on_tweets",
         collection_class=set,

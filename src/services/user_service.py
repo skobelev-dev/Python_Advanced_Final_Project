@@ -1,3 +1,5 @@
+from typing import Dict, Any
+
 from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 
@@ -62,7 +64,7 @@ class UserService:
 
         his_followings = our_user.follow
 
-        data = {"result": True, "tweets": []}
+        data: Dict[str, Any] = {"result": True, "tweets": []}
 
         for following in his_followings:
             author = {"id": following.id, "name": following.username}

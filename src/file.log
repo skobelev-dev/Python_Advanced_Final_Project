@@ -1,0 +1,599 @@
+2025-09-23T09:33:09.328678+0300 | DEBUG | msg=2
+2025-09-23T09:33:09.350563+0300 | DEBUG | msg=True
+2025-09-23T09:33:09.798851+0300 | DEBUG | msg=2
+2025-09-23T09:33:09.811492+0300 | DEBUG | msg=True
+2025-09-23T09:33:10.270711+0300 | DEBUG | msg=2
+2025-09-23T09:33:10.282821+0300 | DEBUG | msg=True
+2025-09-23T09:33:10.741575+0300 | DEBUG | msg=True
+2025-09-23T09:33:10.758265+0300 | DEBUG | msg=True
+2025-09-23T09:33:11.215852+0300 | DEBUG | msg=True
+2025-09-23T09:33:11.244585+0300 | DEBUG | msg=True
+2025-09-23T09:33:11.697742+0300 | DEBUG | msg=True
+2025-09-23T09:33:11.712314+0300 | DEBUG | msg=True
+2025-09-23T09:33:12.151959+0300 | DEBUG | msg=2
+2025-09-23T09:33:12.164671+0300 | DEBUG | msg=3
+2025-09-23T09:33:12.174920+0300 | DEBUG | msg=4
+2025-09-23T09:33:12.195072+0300 | DEBUG | msg=True
+2025-09-23T09:33:12.227954+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T09:33:12.675345+0300 | DEBUG | msg=3
+2025-09-23T09:33:12.677760+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T09:33:12.683438+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T09:34:21.116477+0300 | DEBUG | msg=2
+2025-09-23T09:34:21.136068+0300 | DEBUG | msg=True
+2025-09-23T09:34:21.697081+0300 | DEBUG | msg=2
+2025-09-23T09:34:21.710064+0300 | DEBUG | msg=True
+2025-09-23T09:34:22.208252+0300 | DEBUG | msg=2
+2025-09-23T09:34:22.220130+0300 | DEBUG | msg=True
+2025-09-23T09:34:22.682213+0300 | DEBUG | msg=True
+2025-09-23T09:34:22.700326+0300 | DEBUG | msg=True
+2025-09-23T09:34:23.276250+0300 | DEBUG | msg=True
+2025-09-23T09:34:23.289691+0300 | DEBUG | msg=True
+2025-09-23T09:34:23.743132+0300 | DEBUG | msg=True
+2025-09-23T09:34:23.757318+0300 | DEBUG | msg=True
+2025-09-23T09:34:24.294949+0300 | DEBUG | msg=2
+2025-09-23T09:34:24.310906+0300 | DEBUG | msg=3
+2025-09-23T09:34:24.322315+0300 | DEBUG | msg=4
+2025-09-23T09:34:24.338642+0300 | DEBUG | msg=True
+2025-09-23T09:34:24.359394+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T09:34:24.911512+0300 | DEBUG | msg=3
+2025-09-23T09:34:24.913354+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T09:34:24.918024+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T09:39:34.436294+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 4, 'name': 'Паша Вольный'}, {'id': 3, 'name': 'Бенедикт Банкомат'}]}}
+2025-09-23T09:39:34.497182+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 3, 'name': 'Бенедикт Банкомат'}, {'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:39:34.615415+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:39:40.971368+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [{'id': 1, 'name': 'Никита Сиплый'}], 'following': []}}
+2025-09-23T09:39:42.856639+0300 | DEBUG | msg=True
+2025-09-23T09:39:42.876076+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [], 'following': []}}
+2025-09-23T09:41:06.367403+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:41:15.636123+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:41:32.168476+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 4, 'name': 'Паша Вольный'}]}}
+2025-09-23T09:41:32.503122+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 4, 'name': 'Паша Вольный'}]}}
+2025-09-23T09:41:32.657385+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:41:38.781764+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:41:44.639839+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:41:54.398060+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:41:54.443176+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:41:54.489437+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:41:54.514604+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:42:07.712688+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:42:07.814362+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 4, 'name': 'Паша Вольный'}]}}
+2025-09-23T09:42:07.899081+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:44:27.080766+0300 | DEBUG | msg={'result': True, 'user': {'id': 5, 'name': 'Владимир Богатырёв', 'followers': [], 'following': []}}
+2025-09-23T09:44:40.503809+0300 | DEBUG | msg=True
+2025-09-23T09:44:40.528342+0300 | DEBUG | msg={'result': True, 'user': {'id': 5, 'name': 'Владимир Богатырёв', 'followers': [{'id': 1, 'name': 'Никита Сиплый'}], 'following': []}}
+2025-09-23T09:44:57.302311+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:44:57.583118+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}, {'id': 5, 'name': 'Владимир Богатырёв'}]}}
+2025-09-23T09:44:57.690446+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:45:20.893861+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 4, 'name': 'Паша Вольный'}, {'id': 5, 'name': 'Владимир Богатырёв'}]}}
+2025-09-23T09:45:21.163660+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:45:21.286927+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:45:29.596658+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [], 'following': []}}
+2025-09-23T09:45:36.661478+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:45:56.784986+0300 | DEBUG | msg={'result': True, 'user': {'id': 4, 'name': 'Паша Вольный', 'followers': [{'id': 1, 'name': 'Никита Сиплый'}], 'following': []}}
+2025-09-23T09:46:02.550645+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:46:11.197479+0300 | DEBUG | msg=151
+2025-09-23T09:46:11.230854+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:46:17.782173+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:46:31.154278+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:46:32.170196+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [], 'following': []}}
+2025-09-23T09:46:56.065480+0300 | DEBUG | msg=True
+2025-09-23T09:46:56.106871+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [{'id': 1, 'name': 'Никита Сиплый'}], 'following': []}}
+2025-09-23T09:46:57.380840+0300 | DEBUG | msg=True
+2025-09-23T09:46:57.401778+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [], 'following': []}}
+2025-09-23T09:47:11.516111+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:47:20.907769+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [], 'following': []}}
+2025-09-23T09:48:08.679300+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:48:09.739329+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 4, 'name': 'Паша Вольный'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:48:27.914331+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 4, 'name': 'Паша Вольный'}]}}
+2025-09-23T09:48:28.225693+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T09:48:28.354061+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T09:48:39.874092+0300 | DEBUG | msg={'result': True, 'user': {'id': 3, 'name': 'Бенедикт Банкомат', 'followers': [], 'following': []}}
+2025-09-23T09:48:41.739035+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T10:10:36.923355+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:10:37.087451+0300 | DEBUG | msg=2
+2025-09-23T10:10:37.091837+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:10:37.105682+0300 | DEBUG | msg=True
+2025-09-23T10:10:37.529678+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:10:37.556399+0300 | DEBUG | msg=2
+2025-09-23T10:10:37.560125+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:10:37.567591+0300 | DEBUG | msg=True
+2025-09-23T10:10:38.013758+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:10:38.038255+0300 | DEBUG | msg=2
+2025-09-23T10:10:38.041919+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:10:38.049513+0300 | DEBUG | msg=True
+2025-09-23T10:10:38.572203+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:10:38.606663+0300 | DEBUG | msg=True
+2025-09-23T10:10:38.610273+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:10:38.622722+0300 | DEBUG | msg=True
+2025-09-23T10:10:39.165258+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:10:39.195324+0300 | DEBUG | msg=True
+2025-09-23T10:10:39.199198+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:10:39.208010+0300 | DEBUG | msg=True
+2025-09-23T10:10:39.846837+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:10:39.873360+0300 | DEBUG | msg=True
+2025-09-23T10:10:39.877626+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:10:39.888201+0300 | DEBUG | msg=True
+2025-09-23T10:10:40.315747+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:10:40.332833+0300 | DEBUG | msg=2
+2025-09-23T10:10:40.337582+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:10:40.344604+0300 | DEBUG | msg=3
+2025-09-23T10:10:40.348309+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:10:40.354583+0300 | DEBUG | msg=4
+2025-09-23T10:10:40.358834+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:10:40.370176+0300 | DEBUG | msg=True
+2025-09-23T10:10:40.372390+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:10:40.389128+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:10:40.806169+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:10:40.820713+0300 | DEBUG | msg=3
+2025-09-23T10:10:40.822251+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:10:40.826083+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:10:40.826259+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:12:20.895465+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:12:21.064225+0300 | DEBUG | msg=2
+2025-09-23T10:12:21.069062+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:12:21.082733+0300 | DEBUG | msg=True
+2025-09-23T10:12:21.736491+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:12:21.766018+0300 | DEBUG | msg=2
+2025-09-23T10:12:21.771225+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:12:21.780838+0300 | DEBUG | msg=True
+2025-09-23T10:12:22.327825+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:12:22.351729+0300 | DEBUG | msg=2
+2025-09-23T10:12:22.355198+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:12:22.362833+0300 | DEBUG | msg=True
+2025-09-23T10:12:22.788952+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:12:22.822145+0300 | DEBUG | msg=True
+2025-09-23T10:12:22.825653+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:12:22.836696+0300 | DEBUG | msg=True
+2025-09-23T10:12:23.367029+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:12:23.396277+0300 | DEBUG | msg=True
+2025-09-23T10:12:23.400004+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:12:23.408970+0300 | DEBUG | msg=True
+2025-09-23T10:12:23.946448+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:12:23.968681+0300 | DEBUG | msg=True
+2025-09-23T10:12:23.972189+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:12:23.981648+0300 | DEBUG | msg=True
+2025-09-23T10:12:24.408156+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:12:24.425670+0300 | DEBUG | msg=2
+2025-09-23T10:12:24.431351+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:12:24.437931+0300 | DEBUG | msg=3
+2025-09-23T10:12:24.441692+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:12:24.448125+0300 | DEBUG | msg=4
+2025-09-23T10:12:24.452825+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:12:24.464589+0300 | DEBUG | msg=True
+2025-09-23T10:12:24.466806+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:12:24.484317+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:12:24.914635+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:12:24.930385+0300 | DEBUG | msg=3
+2025-09-23T10:12:24.931838+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:12:24.935408+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:12:24.935592+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:13:26.282010+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:13:26.548123+0300 | DEBUG | msg=2
+2025-09-23T10:13:26.552683+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:13:26.565907+0300 | DEBUG | msg=True
+2025-09-23T10:13:27.098607+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:13:27.125635+0300 | DEBUG | msg=2
+2025-09-23T10:13:27.129335+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:13:27.137402+0300 | DEBUG | msg=True
+2025-09-23T10:13:27.573153+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:13:27.596332+0300 | DEBUG | msg=2
+2025-09-23T10:13:27.599943+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:13:27.607923+0300 | DEBUG | msg=True
+2025-09-23T10:13:28.135052+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:13:28.167261+0300 | DEBUG | msg=True
+2025-09-23T10:13:28.171144+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:13:28.184073+0300 | DEBUG | msg=True
+2025-09-23T10:13:28.722313+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:13:28.749591+0300 | DEBUG | msg=True
+2025-09-23T10:13:28.753386+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:13:28.763532+0300 | DEBUG | msg=True
+2025-09-23T10:13:29.284457+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:13:29.307750+0300 | DEBUG | msg=True
+2025-09-23T10:13:29.311674+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:13:29.321197+0300 | DEBUG | msg=True
+2025-09-23T10:13:29.760544+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:13:29.778102+0300 | DEBUG | msg=2
+2025-09-23T10:13:29.782985+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:13:29.789771+0300 | DEBUG | msg=3
+2025-09-23T10:13:29.793475+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:13:29.799926+0300 | DEBUG | msg=4
+2025-09-23T10:13:29.804268+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:13:29.815418+0300 | DEBUG | msg=True
+2025-09-23T10:13:29.817600+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:13:29.834449+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:13:30.251951+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:13:30.265966+0300 | DEBUG | msg=3
+2025-09-23T10:13:30.267591+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:13:30.271385+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:13:30.271738+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:14:43.440386+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:14:43.611634+0300 | DEBUG | msg=2
+2025-09-23T10:14:43.615782+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:14:43.630235+0300 | DEBUG | msg=True
+2025-09-23T10:14:44.070065+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:14:44.102844+0300 | DEBUG | msg=2
+2025-09-23T10:14:44.106982+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:14:44.117289+0300 | DEBUG | msg=True
+2025-09-23T10:14:44.759419+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:14:44.782594+0300 | DEBUG | msg=2
+2025-09-23T10:14:44.786231+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:14:44.793690+0300 | DEBUG | msg=True
+2025-09-23T10:14:45.325800+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:14:45.359395+0300 | DEBUG | msg=True
+2025-09-23T10:14:45.362818+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:14:45.375258+0300 | DEBUG | msg=True
+2025-09-23T10:14:45.910959+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:14:45.941235+0300 | DEBUG | msg=True
+2025-09-23T10:14:45.945066+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:14:45.953912+0300 | DEBUG | msg=True
+2025-09-23T10:14:46.507934+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:14:46.532736+0300 | DEBUG | msg=True
+2025-09-23T10:14:46.536340+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:14:46.547575+0300 | DEBUG | msg=True
+2025-09-23T10:14:46.982077+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:14:47.000334+0300 | DEBUG | msg=2
+2025-09-23T10:14:47.006094+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:14:47.013276+0300 | DEBUG | msg=3
+2025-09-23T10:14:47.017024+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:14:47.023944+0300 | DEBUG | msg=4
+2025-09-23T10:14:47.028795+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:14:47.040883+0300 | DEBUG | msg=True
+2025-09-23T10:14:47.043159+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:14:47.062254+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:14:47.521198+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:14:47.535416+0300 | DEBUG | msg=3
+2025-09-23T10:14:47.537295+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:14:47.541053+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:14:47.541244+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:15:36.410576+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:15:36.689847+0300 | DEBUG | msg=2
+2025-09-23T10:15:36.693839+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:15:36.705757+0300 | DEBUG | msg=True
+2025-09-23T10:15:37.126147+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:15:37.153421+0300 | DEBUG | msg=2
+2025-09-23T10:15:37.157167+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:15:37.164805+0300 | DEBUG | msg=True
+2025-09-23T10:15:37.590313+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:15:37.620110+0300 | DEBUG | msg=2
+2025-09-23T10:15:37.624268+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:15:37.633437+0300 | DEBUG | msg=True
+2025-09-23T10:15:38.165534+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:15:38.207719+0300 | DEBUG | msg=True
+2025-09-23T10:15:38.211676+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:15:38.224312+0300 | DEBUG | msg=True
+2025-09-23T10:15:38.772644+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:15:38.790837+0300 | DEBUG | msg=True
+2025-09-23T10:15:38.794394+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:15:38.803300+0300 | DEBUG | msg=True
+2025-09-23T10:15:39.435514+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:15:39.457295+0300 | DEBUG | msg=True
+2025-09-23T10:15:39.460837+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:15:39.470644+0300 | DEBUG | msg=True
+2025-09-23T10:15:39.903259+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:15:39.920470+0300 | DEBUG | msg=2
+2025-09-23T10:15:39.925607+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:15:39.932490+0300 | DEBUG | msg=3
+2025-09-23T10:15:39.935946+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:15:39.942569+0300 | DEBUG | msg=4
+2025-09-23T10:15:39.946947+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:15:39.958071+0300 | DEBUG | msg=True
+2025-09-23T10:15:39.960345+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:15:39.977560+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:15:40.522329+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:15:40.536757+0300 | DEBUG | msg=3
+2025-09-23T10:15:40.538325+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:15:40.542227+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:15:40.542412+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:30:02.232403+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:30:02.511991+0300 | DEBUG | msg=2
+2025-09-23T10:30:02.516465+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:30:02.529196+0300 | DEBUG | msg=True
+2025-09-23T10:30:02.949739+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:30:02.977014+0300 | DEBUG | msg=2
+2025-09-23T10:30:02.981366+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:30:02.988820+0300 | DEBUG | msg=True
+2025-09-23T10:30:03.430705+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:30:03.452440+0300 | DEBUG | msg=2
+2025-09-23T10:30:03.455810+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:30:03.462861+0300 | DEBUG | msg=True
+2025-09-23T10:30:03.879361+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:30:03.919374+0300 | DEBUG | msg=True
+2025-09-23T10:30:03.923110+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:30:03.935416+0300 | DEBUG | msg=True
+2025-09-23T10:30:04.380457+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:30:04.400101+0300 | DEBUG | msg=True
+2025-09-23T10:30:04.404261+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:30:04.414752+0300 | DEBUG | msg=True
+2025-09-23T10:30:04.835209+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:30:04.856987+0300 | DEBUG | msg=True
+2025-09-23T10:30:04.860919+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:30:04.870829+0300 | DEBUG | msg=True
+2025-09-23T10:30:05.290119+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:30:05.310763+0300 | DEBUG | msg=2
+2025-09-23T10:30:05.316249+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:30:05.323644+0300 | DEBUG | msg=3
+2025-09-23T10:30:05.327671+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:30:05.335422+0300 | DEBUG | msg=4
+2025-09-23T10:30:05.340306+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:30:05.353562+0300 | DEBUG | msg=True
+2025-09-23T10:30:05.355800+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:30:05.373702+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:30:05.808115+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:30:05.822741+0300 | DEBUG | msg=3
+2025-09-23T10:30:05.824228+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:30:05.828006+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:30:05.828274+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:41:05.816455+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:41:05.977429+0300 | DEBUG | msg=2
+2025-09-23T10:41:05.981822+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:41:05.995486+0300 | DEBUG | msg=True
+2025-09-23T10:41:06.444505+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:41:06.471788+0300 | DEBUG | msg=2
+2025-09-23T10:41:06.475528+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:41:06.483204+0300 | DEBUG | msg=True
+2025-09-23T10:41:07.010338+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:41:07.035155+0300 | DEBUG | msg=2
+2025-09-23T10:41:07.038876+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:41:07.046924+0300 | DEBUG | msg=True
+2025-09-23T10:41:07.496224+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:41:07.528686+0300 | DEBUG | msg=True
+2025-09-23T10:41:07.532462+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:41:07.544024+0300 | DEBUG | msg=True
+2025-09-23T10:41:07.987844+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:41:08.017153+0300 | DEBUG | msg=True
+2025-09-23T10:41:08.020934+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:41:08.030428+0300 | DEBUG | msg=True
+2025-09-23T10:41:08.470102+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:41:08.492854+0300 | DEBUG | msg=True
+2025-09-23T10:41:08.496496+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:41:08.506668+0300 | DEBUG | msg=True
+2025-09-23T10:41:08.939631+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:41:08.956475+0300 | DEBUG | msg=2
+2025-09-23T10:41:08.962008+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:41:08.968795+0300 | DEBUG | msg=3
+2025-09-23T10:41:08.972286+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:41:08.978801+0300 | DEBUG | msg=4
+2025-09-23T10:41:08.982920+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:41:08.993874+0300 | DEBUG | msg=True
+2025-09-23T10:41:08.996092+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:41:09.012371+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:41:09.476840+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:41:09.491733+0300 | DEBUG | msg=3
+2025-09-23T10:41:09.493249+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:41:09.497226+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:41:09.497407+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T10:56:48.410603+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:56:48.575483+0300 | DEBUG | msg=2
+2025-09-23T10:56:48.579784+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:56:48.593681+0300 | DEBUG | msg=True
+2025-09-23T10:56:49.144660+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T10:56:49.170870+0300 | DEBUG | msg=2
+2025-09-23T10:56:49.174361+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:56:49.182581+0300 | DEBUG | msg=True
+2025-09-23T10:56:49.605987+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T10:56:49.630084+0300 | DEBUG | msg=2
+2025-09-23T10:56:49.634089+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T10:56:49.641362+0300 | DEBUG | msg=True
+2025-09-23T10:56:50.077692+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T10:56:50.113804+0300 | DEBUG | msg=True
+2025-09-23T10:56:50.117433+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T10:56:50.130727+0300 | DEBUG | msg=True
+2025-09-23T10:56:50.557912+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T10:56:50.588378+0300 | DEBUG | msg=True
+2025-09-23T10:56:50.591997+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T10:56:50.601152+0300 | DEBUG | msg=True
+2025-09-23T10:56:51.157878+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:56:51.179417+0300 | DEBUG | msg=True
+2025-09-23T10:56:51.183259+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T10:56:51.192492+0300 | DEBUG | msg=True
+2025-09-23T10:56:51.819782+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T10:56:51.836780+0300 | DEBUG | msg=2
+2025-09-23T10:56:51.841857+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T10:56:51.848529+0300 | DEBUG | msg=3
+2025-09-23T10:56:51.852774+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T10:56:51.859387+0300 | DEBUG | msg=4
+2025-09-23T10:56:51.864158+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T10:56:51.875214+0300 | DEBUG | msg=True
+2025-09-23T10:56:51.877388+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T10:56:51.894347+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T10:56:52.558630+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:56:52.573344+0300 | DEBUG | msg=3
+2025-09-23T10:56:52.575294+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T10:56:52.579134+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T10:56:52.579321+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T11:14:23.282395+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:14:23.448398+0300 | DEBUG | msg=2
+2025-09-23T11:14:23.452869+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:14:23.465415+0300 | DEBUG | msg=True
+2025-09-23T11:14:23.911698+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T11:14:23.939050+0300 | DEBUG | msg=2
+2025-09-23T11:14:23.942742+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:14:23.951034+0300 | DEBUG | msg=True
+2025-09-23T11:14:24.613855+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T11:14:24.639094+0300 | DEBUG | msg=2
+2025-09-23T11:14:24.642737+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:14:24.650325+0300 | DEBUG | msg=True
+2025-09-23T11:14:25.101038+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T11:14:25.146091+0300 | DEBUG | msg=True
+2025-09-23T11:14:25.150601+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T11:14:25.164356+0300 | DEBUG | msg=True
+2025-09-23T11:14:25.629142+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T11:14:25.648540+0300 | DEBUG | msg=True
+2025-09-23T11:14:25.652485+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T11:14:25.661790+0300 | DEBUG | msg=True
+2025-09-23T11:14:26.219298+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:14:26.244152+0300 | DEBUG | msg=True
+2025-09-23T11:14:26.248901+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T11:14:26.262331+0300 | DEBUG | msg=True
+2025-09-23T11:14:26.814815+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T11:14:26.833685+0300 | DEBUG | msg=2
+2025-09-23T11:14:26.839328+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:14:26.846063+0300 | DEBUG | msg=3
+2025-09-23T11:14:26.849784+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T11:14:26.856480+0300 | DEBUG | msg=4
+2025-09-23T11:14:26.860895+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:14:26.873122+0300 | DEBUG | msg=True
+2025-09-23T11:14:26.875349+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:14:26.893324+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T11:14:27.552118+0300 | ERROR | msg=HTTP error occurred: 500 - <class 'Exception'> - meow
+2025-09-23T11:14:28.051653+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:14:28.067336+0300 | DEBUG | msg=3
+2025-09-23T11:14:28.068888+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T11:14:28.072443+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:14:28.072639+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T11:18:28.980799+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:18:29.151758+0300 | DEBUG | msg=2
+2025-09-23T11:18:29.155737+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:18:29.170095+0300 | DEBUG | msg=True
+2025-09-23T11:18:29.621887+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T11:18:29.651807+0300 | DEBUG | msg=2
+2025-09-23T11:18:29.656098+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:18:29.666041+0300 | DEBUG | msg=True
+2025-09-23T11:18:30.108025+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T11:18:30.131683+0300 | DEBUG | msg=2
+2025-09-23T11:18:30.135179+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:18:30.142444+0300 | DEBUG | msg=True
+2025-09-23T11:18:30.700428+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T11:18:30.733169+0300 | DEBUG | msg=True
+2025-09-23T11:18:30.736517+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T11:18:30.748027+0300 | DEBUG | msg=True
+2025-09-23T11:18:31.173294+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T11:18:31.202534+0300 | DEBUG | msg=True
+2025-09-23T11:18:31.206018+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T11:18:31.215425+0300 | DEBUG | msg=True
+2025-09-23T11:18:31.650201+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:18:31.673849+0300 | DEBUG | msg=True
+2025-09-23T11:18:31.677580+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T11:18:31.688653+0300 | DEBUG | msg=True
+2025-09-23T11:18:32.120230+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T11:18:32.137172+0300 | DEBUG | msg=2
+2025-09-23T11:18:32.142811+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:18:32.149698+0300 | DEBUG | msg=3
+2025-09-23T11:18:32.153411+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T11:18:32.160480+0300 | DEBUG | msg=4
+2025-09-23T11:18:32.164951+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:18:32.175641+0300 | DEBUG | msg=True
+2025-09-23T11:18:32.178032+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:18:32.195953+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T11:18:32.748614+0300 | ERROR | msg=HTTP error occurred: 500 - <class 'Exception'> - meow
+2025-09-23T11:18:33.177914+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:18:33.191330+0300 | DEBUG | msg=3
+2025-09-23T11:18:33.192958+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T11:18:33.196842+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:18:33.197101+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T11:28:30.292733+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:28:30.560320+0300 | DEBUG | msg=2
+2025-09-23T11:28:30.564916+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:28:30.578580+0300 | DEBUG | msg=True
+2025-09-23T11:28:31.016131+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T11:28:31.046132+0300 | DEBUG | msg=2
+2025-09-23T11:28:31.050123+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:28:31.058344+0300 | DEBUG | msg=True
+2025-09-23T11:28:31.718756+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T11:28:31.743365+0300 | DEBUG | msg=2
+2025-09-23T11:28:31.746969+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:28:31.754307+0300 | DEBUG | msg=True
+2025-09-23T11:28:32.190187+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T11:28:32.225461+0300 | DEBUG | msg=True
+2025-09-23T11:28:32.229812+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T11:28:32.243901+0300 | DEBUG | msg=True
+2025-09-23T11:28:32.685898+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T11:28:32.715359+0300 | DEBUG | msg=True
+2025-09-23T11:28:32.718992+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T11:28:32.727845+0300 | DEBUG | msg=True
+2025-09-23T11:28:33.153598+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:28:33.178805+0300 | DEBUG | msg=True
+2025-09-23T11:28:33.182454+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T11:28:33.193287+0300 | DEBUG | msg=True
+2025-09-23T11:28:33.636809+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T11:28:33.653680+0300 | DEBUG | msg=2
+2025-09-23T11:28:33.658808+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:28:33.665304+0300 | DEBUG | msg=3
+2025-09-23T11:28:33.668951+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T11:28:33.676267+0300 | DEBUG | msg=4
+2025-09-23T11:28:33.681245+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:28:33.691746+0300 | DEBUG | msg=True
+2025-09-23T11:28:33.695070+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:28:33.713755+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T11:28:34.267523+0300 | ERROR | msg=HTTP error occurred: 500 - <class 'Exception'> - meow
+2025-09-23T11:28:34.800692+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:28:34.815369+0300 | DEBUG | msg=3
+2025-09-23T11:28:34.816935+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T11:28:34.820923+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:28:34.821126+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T11:29:40.068690+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:29:40.258433+0300 | DEBUG | msg=2
+2025-09-23T11:29:40.262737+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:29:40.275666+0300 | DEBUG | msg=True
+2025-09-23T11:29:40.709992+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1])
+2025-09-23T11:29:40.735964+0300 | DEBUG | msg=2
+2025-09-23T11:29:40.739448+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:29:40.747885+0300 | DEBUG | msg=True
+2025-09-23T11:29:41.323236+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[1, 2])
+2025-09-23T11:29:41.347990+0300 | DEBUG | msg=2
+2025-09-23T11:29:41.351777+0300 | INFO | msg=Пользователь api_key='test' удаляет твит id=2
+2025-09-23T11:29:41.361029+0300 | DEBUG | msg=True
+2025-09-23T11:29:41.791489+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=2
+2025-09-23T11:29:41.824036+0300 | DEBUG | msg=True
+2025-09-23T11:29:41.827607+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=2
+2025-09-23T11:29:41.840113+0300 | DEBUG | msg=True
+2025-09-23T11:29:42.281632+0300 | INFO | msg=Пользователь api_key='test' подписывается на пользователя id=3
+2025-09-23T11:29:42.310869+0300 | DEBUG | msg=True
+2025-09-23T11:29:42.314532+0300 | INFO | msg=Пользователь api_key='test' отписывается пользователя id=3
+2025-09-23T11:29:42.322836+0300 | DEBUG | msg=True
+2025-09-23T11:29:42.753137+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:29:42.775674+0300 | DEBUG | msg=True
+2025-09-23T11:29:42.779088+0300 | INFO | msg=Пользователь api_key='test' убирает лайк с твита id=1
+2025-09-23T11:29:42.788505+0300 | DEBUG | msg=True
+2025-09-23T11:29:43.241924+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string0', tweet_media_ids=[])
+2025-09-23T11:29:43.258281+0300 | DEBUG | msg=2
+2025-09-23T11:29:43.263216+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string1', tweet_media_ids=[])
+2025-09-23T11:29:43.269201+0300 | DEBUG | msg=3
+2025-09-23T11:29:43.272610+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' создает твит tweet=TweetAddSchema(tweet_data='string2', tweet_media_ids=[])
+2025-09-23T11:29:43.279823+0300 | DEBUG | msg=4
+2025-09-23T11:29:43.284044+0300 | INFO | msg=Пользователь api_key='test' ставит лайк на твит id=1
+2025-09-23T11:29:43.295117+0300 | DEBUG | msg=True
+2025-09-23T11:29:43.297346+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:29:43.314463+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 1, 'content': 'Тестовый твит', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\4f071486a3ec42b1c791e2e05150794b.jpeg', 'C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\jax.jpg'], 'author': {'id': 2, 'name': 'Алёна Мирная'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 2, 'content': 'string0', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 3, 'content': 'string1', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}, {'id': 4, 'content': 'string2', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': []}]}
+2025-09-23T11:29:43.738300+0300 | ERROR | msg=HTTP error occurred: 500 - <class 'Exception'> - meow
+2025-09-23T11:29:44.171514+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:29:44.186511+0300 | DEBUG | msg=3
+2025-09-23T11:29:44.188076+0300 | DEBUG | msg=result=True media_id=3
+2025-09-23T11:29:44.192251+0300 | INFO | msg=Пользователь загружает картинку(-ки)
+2025-09-23T11:29:44.192508+0300 | ERROR | msg=image/png
+NoneType: None
+2025-09-23T11:46:56.089395+0300 | INFO | msg=Пользователь api_key='test' попадает на свою новостную ленту
+2025-09-23T11:46:56.860645+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 2, 'name': 'Алёна Мирная'}, {'id': 4, 'name': 'Паша Вольный'}, {'id': 5, 'name': 'Владимир Богатырёв'}]}}
+2025-09-23T11:46:56.992595+0300 | INFO | msg=Пользователь api_key='test' попадает на свою новостную ленту
+2025-09-23T11:46:57.008962+0300 | DEBUG | msg={'result': True, 'user': {'id': 1, 'name': 'Никита Сиплый', 'followers': [], 'following': [{'id': 4, 'name': 'Паша Вольный'}, {'id': 5, 'name': 'Владимир Богатырёв'}, {'id': 2, 'name': 'Алёна Мирная'}]}}
+2025-09-23T11:46:57.271319+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:46:57.293249+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T11:47:00.415199+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='ацфа', tweet_media_ids=[])
+2025-09-23T11:47:00.434306+0300 | DEBUG | msg=152
+2025-09-23T11:47:00.519591+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:47:00.536732+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T11:47:10.940795+0300 | INFO | msg=Пользователь api_key='test' создает твит tweet=TweetAddSchema(tweet_data='последний\n', tweet_media_ids=[])
+2025-09-23T11:47:10.966020+0300 | DEBUG | msg=153
+2025-09-23T11:47:11.108214+0300 | INFO | msg=Пользователь api_key='test' запрашивает твиты для своей ленты
+2025-09-23T11:47:11.124621+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 7, 'content': 'awf', 'attachments': [], 'author': {'id': 4, 'name': 'Паша Вольный'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}]}
+2025-09-23T11:47:32.268255+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' запрашивает твиты для своей ленты
+2025-09-23T11:47:32.283102+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 5, 'content': 'awfawf', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 8, 'content': 'привет\n', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 9, 'content': 'string', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 10, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 143, 'content': 'dawf', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 150, 'content': 'новый паф', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\maxresdefault.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 151, 'content': 'ацфа', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 152, 'content': 'ацфа', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 153, 'content': 'последний\n', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 62, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 63, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 64, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 77, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 78, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 79, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 98, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 99, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 100, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 101, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 102, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 103, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 104, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 105, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 106, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 107, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 108, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 109, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}]}
+2025-09-23T11:47:32.373868+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' попадает на свою новостную ленту
+2025-09-23T11:47:32.395570+0300 | DEBUG | msg={'result': True, 'user': {'id': 4, 'name': 'Паша Вольный', 'followers': [{'id': 1, 'name': 'Никита Сиплый'}], 'following': []}}
+2025-09-23T11:47:32.973053+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' попадает на свою новостную ленту
+2025-09-23T11:47:32.974254+0300 | INFO | msg=Пользователь api_key='c25b724ebe8d1ad71c2bd553d31a5760' запрашивает твиты для своей ленты
+2025-09-23T11:47:32.990454+0300 | DEBUG | msg={'result': True, 'user': {'id': 4, 'name': 'Паша Вольный', 'followers': [{'id': 1, 'name': 'Никита Сиплый'}], 'following': []}}
+2025-09-23T11:47:33.251284+0300 | DEBUG | msg={'result': True, 'tweets': [{'id': 6, 'content': 'awfaw', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 3, 'name': 'Бенедикт Банкомат'}, 'likes': [{'user_id': 1, 'name': 'Никита Сиплый'}]}, {'id': 5, 'content': 'awfawf', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 8, 'content': 'привет\n', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 9, 'content': 'string', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 10, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 143, 'content': 'dawf', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 147, 'content': 'коть\n', 'attachments': [], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 148, 'content': 'коть', 'attachments': ['static\\pictures\\hqdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 149, 'content': 'небо ', 'attachments': ['static\\pictures\\maxresdefault.jpg'], 'author': {'id': 5, 'name': 'Владимир Богатырёв'}, 'likes': []}, {'id': 150, 'content': 'новый паф', 'attachments': ['C:\\Users\\dabil\\PycharmProjects\\python_advanced_diploma\\src\\static\\pictures\\maxresdefault.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 151, 'content': 'ацфа', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 152, 'content': 'ацфа', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 153, 'content': 'последний\n', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 62, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 63, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 64, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 77, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 78, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 79, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 98, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 99, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 100, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 101, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 102, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 103, 'content': 'string1', 'attachments': ['static/pictures/previewfile_3048845638.jpg', 'static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 104, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 105, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 106, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 107, 'content': 'string1', 'attachments': [], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 108, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}, {'id': 109, 'content': 'string1', 'attachments': ['static/pictures/ScreenShot_20250920192752.jpeg', 'static/pictures/previewfile_3048845638.jpg'], 'author': {'id': 1, 'name': 'Никита Сиплый'}, 'likes': []}]}

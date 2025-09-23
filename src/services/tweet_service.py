@@ -1,3 +1,5 @@
+from typing import Dict, Any
+
 from sqlalchemy import and_, case, select, text
 from sqlalchemy.orm import joinedload, selectinload
 
@@ -79,7 +81,7 @@ class TweetService:
 
         order_case = case({id_: index for index, id_ in enumerate(ids)}, value=Tweet.id)
 
-        data = {"result": True, "tweets": []}
+        data: Dict[str, Any] = {"result": True, "tweets": []}
 
         print(ids)
 

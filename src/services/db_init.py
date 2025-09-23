@@ -9,7 +9,7 @@ from src.services.tweet_service import TweetService
 
 
 async def init_users(test_db: bool = False):
-    session, engine = get_session(test_db)
+    session, engine = get_async_session(test_db)
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.drop_all)
         await conn.run_sync(Base.metadata.create_all)

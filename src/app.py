@@ -43,7 +43,7 @@ async def favicon():
 
 
 @app.exception_handler(ValueError)
-async def global_exception_handler(request: Request, exc: ValueError):
+async def global_value_error_handler(request: Request, exc: ValueError):
     logger.error(f"HTTP error occurred: {404} - {type(exc)} - {str(exc)}")
     return JSONResponse(
         status_code=status.HTTP_404_NOT_FOUND,

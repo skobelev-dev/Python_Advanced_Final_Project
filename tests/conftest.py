@@ -1,10 +1,10 @@
 import pytest
 from sqlalchemy import text
 
-from src.models import get_session
+from src.models import get_async_session
 from src.services.db_init import init_users
 
-_, engine = get_session(for_testing=True)
+_, engine = get_async_session(for_testing=True)
 
 
 @pytest.fixture(scope="function", autouse=True)

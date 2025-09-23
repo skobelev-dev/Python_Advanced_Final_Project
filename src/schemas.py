@@ -28,8 +28,8 @@ class ResponseSchema(BaseModel):
 
 class TweetAddSchema(BaseModel):
     tweet_data: str = Field(max_length=300)
-    tweet_media_ids: List[int] | None = Field(
-        default=None, examples=[set(random.randint(1, 3) for _ in range(3))]
+    tweet_media_ids: List[int] = Field(
+        examples=[set(random.randint(1, 3) for _ in range(3))]
     )
 
     @field_validator("tweet_media_ids")

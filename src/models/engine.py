@@ -29,7 +29,7 @@ def get_engine(for_testing=False):
     return engine
 
 
-def get_session(for_testing=False):
+def get_async_session(for_testing=False):
     engine = get_engine(for_testing)
     session = async_sessionmaker(engine, expire_on_commit=False, autoflush=False)
     return session, engine
