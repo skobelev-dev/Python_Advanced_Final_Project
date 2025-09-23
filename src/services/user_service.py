@@ -1,7 +1,7 @@
+from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 
-from src.models import User, Tweet, Picture
-from sqlalchemy import select
+from src.models import Picture, Tweet, User
 
 
 class UserService:

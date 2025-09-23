@@ -1,5 +1,3 @@
-import time
-
 import pytest
 from sqlalchemy import text
 
@@ -23,9 +21,9 @@ async def reset_and_seed_db():
 
 @pytest.fixture
 async def ac():
-    from httpx import AsyncClient
-    from httpx import ASGITransport
-    from src.app import app, s_dept, get_session
+    from httpx import ASGITransport, AsyncClient
+
+    from src.app import app, get_session, s_dept
 
     app.dependency_overrides[get_session] = s_dept
 

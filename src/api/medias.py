@@ -1,13 +1,14 @@
 import os.path
-from typing import Annotated
 import pathlib
-import aiofiles
-from fastapi import HTTPException, UploadFile, File, APIRouter
-from starlette import status
-from src.logging_loguru import logger
-from src import services
-from src.api.config import allowed_content_types, SDEP
+from typing import Annotated
 
+import aiofiles
+from fastapi import APIRouter, File, HTTPException, UploadFile
+from starlette import status
+
+from src import services
+from src.api.config import SDEP, allowed_content_types
+from src.logging_loguru import logger
 from src.schemas import MediaSchema
 
 medias_router = APIRouter()

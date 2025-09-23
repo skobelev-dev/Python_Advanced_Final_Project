@@ -1,15 +1,15 @@
 from fastapi import APIRouter, HTTPException
 from starlette import status
+
 from src import services
 from src.api.config import DEP, SDEP
-
+from src.logging_loguru import logger
 from src.schemas import (
+    ResponseSchema,
     TweetAddSchema,
     TweetSchema,
-    ResponseSchema,
     TweetsSchema,
 )
-from src.logging_loguru import logger
 
 tweet_router = APIRouter()
 

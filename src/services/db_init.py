@@ -1,12 +1,10 @@
+import asyncio
 import os.path
 import pathlib
 
 from sqlalchemy import select
 
 from src.models import *  # noqa
-
-import asyncio
-
 from src.services.tweet_service import TweetService
 
 

@@ -1,8 +1,10 @@
-from sqlalchemy.orm import mapped_column, Mapped, relationship
-from sqlalchemy import String, ForeignKey, text
-from src.models.base import Base, int_pk
-from src import models
 import datetime
+
+from sqlalchemy import ForeignKey, String, text
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from src import models
+from src.models.base import Base, int_pk
 
 
 class Tweet(Base):

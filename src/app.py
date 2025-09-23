@@ -1,22 +1,21 @@
 import os.path
-from contextlib import asynccontextmanager
 import pathlib
+
+from fastapi import Depends, FastAPI, Request, status
 from fastapi.encoders import jsonable_encoder
-from fastapi import status
-from starlette.responses import JSONResponse, FileResponse
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import HTMLResponse
+from fastapi.staticfiles import StaticFiles
+from starlette.responses import FileResponse, JSONResponse
+
+from src.api import main_router
 from src.api.config import (
-    templates,
     common_query_param,
     get_session,
     get_session_for_testing,
+    templates,
 )
-from fastapi import FastAPI, Request, Depends
-from fastapi.responses import HTMLResponse
-from fastapi.staticfiles import StaticFiles
-from src.api import main_router
-from fastapi.middleware.cors import CORSMiddleware
 from src.logging_loguru import logger
-
 
 s_dept = get_session_for_testing
 app = FastAPI(dependencies=[Depends(common_query_param), Depends(get_session)])

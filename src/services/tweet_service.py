@@ -1,7 +1,7 @@
+from sqlalchemy import and_, case, select, text
 from sqlalchemy.orm import joinedload, selectinload
 
-from src.models import Tweet, Picture, User
-from sqlalchemy import select, text, case, and_
+from src.models import Picture, Tweet, User
 
 
 class TweetService:

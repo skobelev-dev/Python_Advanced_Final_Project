@@ -1,5 +1,6 @@
-from sqlalchemy.orm import mapped_column, Mapped, relationship
-from sqlalchemy import String, Sequence
+from sqlalchemy import Sequence, String
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
 from src.models.base import Base
 
 

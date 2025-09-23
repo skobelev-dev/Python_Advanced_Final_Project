@@ -1,13 +1,10 @@
+import json
 import os.path
-
 import pathlib
-
 
 import pytest
 
-from src.schemas import TweetSchema, ResponseSchema, TweetsSchema
-
-import json
+from src.schemas import ResponseSchema, TweetSchema, TweetsSchema
 
 
 @pytest.mark.parametrize("img_ids", [[], [1], [1, 2]])

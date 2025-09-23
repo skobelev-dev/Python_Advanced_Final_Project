@@ -1,5 +1,6 @@
-from src.models import Picture
 from sqlalchemy import select
+
+from src.models import Picture
 
 
 class PictureService:
