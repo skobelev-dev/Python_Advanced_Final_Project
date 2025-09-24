@@ -1,6 +1,7 @@
+from pathlib import Path
+
 from fastapi import Depends, Header
 from starlette.templating import Jinja2Templates
-from pathlib import Path
 
 from src.models.engine import get_async_session
 

@@ -4,12 +4,8 @@ from starlette import status
 from src import services
 from src.api.config import DEP, SDEP
 from src.logging_loguru import logger
-from src.schemas import (
-    ResponseSchema,
-    TweetAddSchema,
-    TweetSchema,
-    TweetsSchemaPathEdition,
-)
+from src.schemas import (ResponseSchema, TweetAddSchema, TweetSchema,
+                         TweetsSchemaPathEdition)
 
 tweet_router = APIRouter()
 

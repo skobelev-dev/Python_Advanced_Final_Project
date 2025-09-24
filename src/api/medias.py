@@ -1,5 +1,6 @@
 import os.path
 from typing import Annotated
+from pathlib import Path
 
 import aiofiles
 from fastapi import APIRouter, File, HTTPException, UploadFile
@@ -27,12 +28,12 @@ async def add_media(
             detail=f"Allowed content types: {allowed_content_types}",
         )
     try:
-        path = os.path.join(
-            "static", "pictures", file.filename if file.filename else " "
-        )
-        img_id = await services.PictureService.create_picture(path, s=s)
+        filename = file.filename or " "
+        abs_path = Path(__file__).parent.parent / "static" / "pictures" / filename
+        static_path = os.path.join("static", "pictures", filename)
+        img_id = await services.PictureService.create_picture(str(static_path), s=s)
         logger.debug(img_id)
-        async with aiofiles.open(path, "wb") as new_file:
+        async with aiofiles.open(abs_path, "wb") as new_file:
             data = await file.read()
             await new_file.write(data)
 

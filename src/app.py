@@ -35,7 +35,7 @@ app = FastAPI(
 
 app.include_router(main_router)
 path = pathlib.Path(__file__).parent
-logger.info("Путь до статики")
+logger.info(f"Путь до статики - {path}")
 app.mount(
     "/css", StaticFiles(directory=os.path.join(path, "static", "css")), name="css"
 )

@@ -90,8 +90,9 @@ class TweetService:
 
         res = await s.execute(
             select(Tweet)
-            .filter(and_(Tweet.id.in_(ids), Tweet.api_key != api_key))
-            .order_by(order_case)  # сортируем в соответствии с порядком в ids
+            # .filter(and_(Tweet.id.in_(ids), Tweet.api_key != api_key))
+            .filter(Tweet.id.in_(ids))
+            .order_by(order_case)
             .options(
                 joinedload(Tweet.user).load_only(User.id, User.username),
                 selectinload(Tweet.pictures).load_only(Picture.path),

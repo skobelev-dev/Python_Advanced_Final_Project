@@ -1,9 +1,9 @@
 import asyncio
 import os.path
-from src.logging_loguru import logger
 
 from sqlalchemy import select
 
+from src.logging_loguru import logger
 from src.models import *  # noqa
 from src.services.tweet_service import TweetService
 
