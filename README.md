@@ -132,7 +132,9 @@ black --diff --check .
 В репозитории присутствует пример HTML-страницы с интерфейсом сервиса.
 
 <p align="center">
-<img src="show/Twittle.gif" alt="little tweeter" width="700" align="center"></p>
+<img src="https://gitlab.com/@vrvrvvr_vrvrvrv/python_advanced_diploma/-/raw/master/show/Twittle.gif" alt="little tweeter" width="700" align="center"></p>
+
+[//]: # (![Описание]&#40;https://gitlab.com/<username>/<repo>/-/raw/<branch>/<path>/<file.gif>&#41;)
 
 ## Контакты и поддержка 📞
 Для вопросов и обратной связи обращайтесь к разработчику.
